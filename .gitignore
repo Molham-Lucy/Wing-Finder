@@ -1,0 +1,24 @@
+# Python virtual environment
+# Never commit your virtual environment folder
+/venv/
+/env/
+/.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and text editor configuration files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
+
+# Log files that might be generated
+*.log
